@@ -1,3 +1,4 @@
+---
 layout: project
 title: "Your Project Title"
 description: "One-line summary of the project"
