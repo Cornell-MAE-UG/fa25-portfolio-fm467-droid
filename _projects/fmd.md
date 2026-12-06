@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "FMD Project Title"
+title: "FMD Project"
 description: "One-line summary of the project"
 ---
 
