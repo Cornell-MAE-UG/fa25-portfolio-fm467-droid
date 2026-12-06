@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Your Project Title"
+title: "Aircraft Pitch Control"
 description: "One-line summary of the project"
 ---
 
