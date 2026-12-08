@@ -2,7 +2,7 @@
 layout: project
 title: Fluid Mechanical Dissection
 description: "MAE 3230 – Fluid Mechanical Dissection"
-image: /assets/images/78482.jpg
+image: /assets/images/71567.jpg
 
 ---
 ## MAE 3230 – Introductory Fluid Mechanics
