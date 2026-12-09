@@ -3,7 +3,11 @@ layout: project
 title: Torque Wrench design report
 description: "MAE 3270 - Applying ANSYS to analyze the stress and deflection of a torque wrench and improve the design"
 image: /assets/images/ansys_stress_concentration.png
-
+imagealt: "ANSYS normal stress contour showing the stress concentration at the drive of the redesigned torque wrench"
+technologies:
+  - Fusion 360
+  - ANSYS Mechanical
+  - Granta EduPack
 ---
 ## MAE 3270 - Mechanics of Materials
 
